@@ -1,0 +1,42 @@
+# --- ChessVault large binaries & weights (download separately, see README) ---
+lc0-*/
+*.exe
+stockfish*
+maia-*.pb.gz
+*.pb.gz
+*.onnx
+
+# --- generated / data artifacts ---
+# chessvault.db and viewer.html are committed on purpose so the demo games are
+# browsable straight from the repo. Other databases stay local.
+reconstructed_*.mp4
+chessvaultnew.db
+
+# --- source media you are hiding (keep your own out of the repo) ---
+*.mp4
+
+# --- optional extras, not needed to run the project ---
+# chessvault.py: old CPU-only prototype, superseded by the GPU encoder/decoder.
+# explainer.html: illustrated write-up; the README covers everything needed to run.
+chessvault.py
+explainer.html
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.Python
+build/
+dist/
+
+# --- editors / os ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.out
+*.err
+_*.py
