@@ -9,11 +9,10 @@ maia-*.pb.gz
 # --- generated / data artifacts ---
 # chessvault.db and viewer.html are committed on purpose so the demo games are
 # browsable straight from the repo. Other databases stay local.
-reconstructed_*.mp4
 chessvaultnew.db
 
 # --- source media you are hiding (keep your own out of the repo) ---
-*.mp4
+# *.mp4
 
 # --- optional extras, not needed to run the project ---
 # chessvault.py: old CPU-only prototype, superseded by the GPU encoder/decoder.
