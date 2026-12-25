@@ -10,7 +10,7 @@ from tqdm import tqdm
 from chessVaultLc0 import Lc0, filter_moves
 
 DB_PATH = "chessvault.db"
-OUTPUT_VIDEO = "reconstructed_rick_gpu.mp4"
+OUTPUT_VIDEO = "reconstructed_video.mp4"
 LC0_PATH = r"lc0-v0.33.0-rc0-windows-gpu-nvidia-cuda11\lc0.exe"
 WEIGHTS_PATH = "maia-1500.pb.gz"
 NUM_WORKERS = min(8, os.cpu_count() or 4)
